@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mustafa Yiğit Pektaş · CEQUENS</title>
-<meta name="description" content="Business Development Manager at CEQUENS. Helping you reach every customer on SMS, WhatsApp and Voice, from one platform.">
+<meta name="description" content="Business Development Manager at CEQUENS. Helping you reach every customer from one platform, now powered by AI agents.">
 <meta property="og:title" content="Mustafa Yiğit Pektaş · CEQUENS">
 <meta property="og:description" content="Business Development Manager at CEQUENS. Book a meeting or save my contact.">
 <meta name="theme-color" content="#121011">
@@ -66,11 +66,18 @@ button,a{font:inherit;color:inherit}
 .bk h3{font-weight:400;font-size:clamp(9px,2vw,12px);letter-spacing:.24em;margin:0 0 .9em}
 .bk p{margin:0;font-weight:300;font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.06em;line-height:1.75;color:#4a4446}
 .bk .dot{display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--red);margin-right:.6em;vertical-align:.05em}
+.hero{display:grid;gap:14px;justify-items:center;max-width:min(560px,92vw)}
+.ai{margin:0;text-align:center;font-size:clamp(14px,2.3vw,16px);line-height:1.5;color:#cfc9bd;text-wrap:balance}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:.1em;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(240,48,52,.6)}100%{box-shadow:0 0 0 10px rgba(240,48,52,0)}}
 .lead{margin:0;max-width:min(560px,92vw);text-align:center;font-weight:500;font-size:clamp(21px,3.6vw,30px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance;color:var(--ink)}
 .hint{font-size:13px;color:var(--mute);letter-spacing:.04em;margin:0;text-align:center}
 </style>
 <main class="stage">
-  <h2 class="lead">Helping you reach every customer on SMS, WhatsApp and Voice, from one platform.</h2>
+  <header class="hero">
+    <h2 class="lead">Helping you reach every customer from one platform.</h2>
+    <p class="ai"><span class="pulse" aria-hidden="true"></span>Now powered by next gen AI agents that answer, qualify and convert your customers 24/7.</p>
+  </header>
   <div class="scene">
     <div class="card" id="card" role="button" tabindex="0" aria-label="Business card of Mustafa Yiğit Pektaş. Press to turn over.">
       <div class="shadow"></div>
