@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mustafa Yiğit Pektaş · CEQUENS</title>
+<meta name="description" content="Business Development Manager at CEQUENS. Helping you reach every customer on SMS, WhatsApp and Voice, from one platform.">
+<meta property="og:title" content="Mustafa Yiğit Pektaş · CEQUENS">
+<meta property="og:description" content="Business Development Manager at CEQUENS. Book a meeting or save my contact.">
+<meta name="theme-color" content="#121011">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, exacting, expensive. A card that wins the table without raising its voice.
+   IDEA: a real bone-white letterpress card lying under a single desk lamp; the light moves, the ink sits in the paper.
+   PICTURE: the card itself, large, tilting with the pointer; red CEQUENS core visible at the edge; flips to a scannable back.
+   COLOUR and TYPE: boardroom charcoal ground, bone stock #F2EDE2, ink #231F20, CEQUENS red #f03034 only on the mark and the edge. Sora throughout.
+   LAYOUT: one centred object, actions in a single calm row beneath, nothing else competing. */
+:root{color-scheme:dark;--bg:#121011;--bg2:#1b1819;--ink:#ece7dc;--mute:#8e8a84;--bone:#f2ede2;--bone2:#e7e0d1;--pi:#231f20;--red:#f03034;--acc:#d42429}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(120% 80% at 50% 18%,#2a2526 0%,var(--bg) 62%);color:var(--ink);font:16px/1.55 Sora,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.stage{min-height:100%;display:grid;place-items:center;padding:clamp(28px,6vh,72px) max(5vw,16px) 40px;gap:34px;align-content:center}
+.scene{perspective:1400px;width:min(560px,92vw)}
+.card{position:relative;width:100%;aspect-ratio:85/55;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.1,1);transform:rotateX(var(--rx,0deg)) rotateY(calc(var(--ry,0deg) + var(--flip,0deg)));cursor:pointer;animation:settle 1.6s cubic-bezier(.2,.7,.1,1) backwards}
+.card.live{transition:transform .12s linear}
+.card.turning{transition:transform .32s cubic-bezier(.5,0,.75,0)}
+.card.landing{transition:transform .42s cubic-bezier(.2,.8,.3,1)}
+.card.snap{transition:none}
+.card .back{display:none}.card.showback .back{display:block}.card.showback .front{display:none}
+@keyframes settle{from{transform:translateY(40px) rotateX(38deg) rotateZ(-6deg);opacity:0}to{opacity:1}}
+.face{position:absolute;inset:0;border-radius:6px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;
+ background:
+  radial-gradient(130% 120% at var(--lx,30%) var(--ly,20%),rgba(255,255,255,.55),rgba(255,255,255,0) 55%),
+  url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .33 0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+  linear-gradient(160deg,var(--bone),var(--bone2));
+ color:var(--pi);box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+/* the red core, seen as the card's edge when it tilts */
+.edge{position:absolute;inset:0;border-radius:6px;background:var(--acc);transform:translateZ(-2.2px)}
+.edge.e2{transform:translateZ(-1.1px);background:#c51f24}
+.shadow{position:absolute;inset:6% 4% -4%;border-radius:10px;background:#000;filter:blur(26px);opacity:.65;transform:translateZ(-60px) translateY(28px)}
+/* letterpress: the ink sits below the paper; its lit lip follows the light */
+.lp{color:#2a2526;text-shadow:calc(var(--sx,0) * 1px) calc(var(--sy,1) * 1px) 0 rgba(255,255,255,.85),calc(var(--sx,0) * -.6px) calc(var(--sy,1) * -.6px) .5px rgba(0,0,0,.28)}
+.f{position:absolute;inset:0;padding:7.5% 8%;display:grid;grid-template-rows:auto 1fr auto}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.logo{width:34%;height:auto;display:block;filter:drop-shadow(calc(var(--sx,0) * .6px) calc(var(--sy,1) * .6px) 0 rgba(255,255,255,.8)) drop-shadow(calc(var(--sx,0) * -.4px) calc(var(--sy,1) * -.4px) .4px rgba(90,0,0,.35))}
+.city{font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.22em;font-weight:400;padding-top:.3em}
+.mid{align-self:center;text-align:center}
+.nm{font-weight:400;font-size:clamp(12.5px,3.3vw,20px);letter-spacing:.28em;margin:0 0 .55em;padding-left:.28em;white-space:nowrap}
+.tt{font-weight:300;font-size:clamp(8.5px,1.9vw,11.5px);letter-spacing:.24em;margin:0;padding-left:.24em}
+.bot{display:flex;justify-content:space-between;gap:12px;font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.12em;font-weight:400}
+.st{display:flex;flex-direction:column;gap:.35em}.st.r{text-align:right;align-items:flex-end}.bot{align-items:flex-end;font-size:clamp(7px,1.55vw,10px)}
+.rule{display:block;width:22px;height:1px;background:var(--red);margin:1.1em auto 0;opacity:.9}
+/* back */
+.b{position:absolute;inset:0;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:7%;padding:9% 9%}
+.qr{width:min(150px,30vw);aspect-ratio:1;display:block}
+.qr rect{fill:#2a2526}
+.bk h3{font-weight:400;font-size:clamp(9px,2vw,12px);letter-spacing:.24em;margin:0 0 .9em}
+.bk p{margin:0;font-weight:300;font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.06em;line-height:1.75;color:#4a4446}
+.bk .dot{display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--red);margin-right:.6em;vertical-align:.05em}
+.lead{margin:0;max-width:min(560px,92vw);text-align:center;font-weight:500;font-size:clamp(21px,3.6vw,30px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance;color:var(--ink)}
+.hint{font-size:13px;color:var(--mute);letter-spacing:.04em;margin:0;text-align:center}
+</style>
+<main class="stage">
+  <h2 class="lead">Helping you reach every customer on SMS, WhatsApp and Voice, from one platform.</h2>
+  <div class="scene">
+    <div class="card" id="card" role="button" tabindex="0" aria-label="Business card of Mustafa Yiğit Pektaş. Press to turn over.">
+      <div class="shadow"></div>
+      <div class="edge"></div><div class="edge e2"></div>
+      <section class="face front">
+        <div class="f">
+          <div class="top">
+            <svg class="logo" viewBox="0 0 298 46" aria-label="CEQUENS"><path fill="#f03034" d="M0 27.152v-.09C-.18 16.727 8.059 8.238 18.352 8.06h.777a17.652 17.652 0 0 1 14.594 6.543 1.3 1.3 0 0 1-.18 1.855l-.031.027-.028.032-5.523 4.273c-.535.418-1.344.36-1.79-.18-1.73-2.12-4.296-3.347-7.042-3.316-5.102 0-8.567 4.332-8.567 9.652v.09c0 5.469 3.434 9.77 8.567 9.77 2.863 0 5.61-1.313 7.34-3.614.449-.48 1.195-.57 1.73-.18l5.492 3.915c.598.418.715 1.254.297 1.851l-.027.032c-3.613 4.75-9.313 7.441-15.281 7.14C8.504 46.098.12 37.91 0 27.691v-.539M40.676 9.195H67.44c.746 0 1.313.598 1.313 1.313v5.976c0 .72-.594 1.317-1.313 1.317H49.656a.33.33 0 0 0-.328.328v4.96c0 .18.149.329.328.329H65.86a1.31 1.31 0 0 1 1.317 1.316v4.961c0 .715-.598 1.313-1.317 1.313H49.656a.33.33 0 0 0-.328.328v5.32c0 .18.149.328.328.328H67.86c.72 0 1.313.598 1.313 1.317v5.617c0 .746-.594 1.312-1.313 1.312H40.645a1.305 1.305 0 0 1-1.313-1.312V10.449c0-.656.598-1.254 1.344-1.254M116.71 29.273V10.54c0-.746.599-1.316 1.313-1.316h7.61c.746 0 1.312.597 1.312 1.316v18.527c0 5.258 2.54 7.77 6.625 7.77 4.09 0 6.625-2.39 6.625-7.5V10.539c0-.746.598-1.316 1.313-1.316h7.941c.746 0 1.313.597 1.313 1.316v18.469c0 11.773-6.746 16.972-17.13 16.972-10.386 0-16.921-5.289-16.921-16.707M158.043 9.195h26.5c.746 0 1.312.598 1.312 1.313v5.976c0 .75-.597 1.317-1.312 1.317h-17.578a.33.33 0 0 0-.328.328v4.96c0 .18.148.329.328.329h15.875c.746 0 1.312.598 1.312 1.316v4.961c0 .715-.593 1.313-1.312 1.313h-15.875a.33.33 0 0 0-.328.328v5.32c0 .18.148.328.328.328h18.203c.715 0 1.312.598 1.312 1.317v5.617c0 .715-.597 1.312-1.312 1.312h-27.125a1.305 1.305 0 0 1-1.313-1.312V10.449c0-.656.567-1.254 1.313-1.254M192.75 9.195h6.621c.809 0 1.555.36 2.063.985l13.906 17.152c.117.148.328.148.476.031.059-.058.118-.148.118-.238V10.539a1.31 1.31 0 0 1 1.316-1.316h7.25c.746 0 1.313.597 1.313 1.316v33.41c0 .746-.598 1.313-1.313 1.313h-6.418c-.832 0-1.61-.387-2.117-1.075l-13.7-18.23c-.117-.148-.327-.18-.445-.059-.09.059-.12.149-.148.27v17.781c0 .746-.598 1.313-1.313 1.313h-7.582a1.305 1.305 0 0 1-1.312-1.313V10.54c0-.746.566-1.344 1.285-1.344M230.11 38.867l3.968-4.75a1.307 1.307 0 0 1 1.793-.21c3.133 2.331 6.922 3.585 10.832 3.644 2.715 0 4.176-.953 4.176-2.508v-.18c0-1.496-1.164-2.36-6.117-3.496-7.758-1.762-13.727-3.972-13.727-11.476v.062c0-6.785 5.34-11.594 14.086-11.594 4.953-.18 9.816 1.254 13.934 4.032a1.34 1.34 0 0 1 .328 1.855l-3.578 4.957a1.355 1.355 0 0 1-1.793.36A17.329 17.329 0 0 0 245 16.636c-2.445 0-3.578 1.043-3.578 2.36v.089c0 1.644 1.223 2.39 6.266 3.555 8.386 1.824 13.546 4.543 13.546 11.386v.118c0 7.472-5.906 11.894-14.77 11.894a25.857 25.857 0 0 1-16.054-5.168 1.309 1.309 0 0 1-.242-1.855l.031-.059M95.344 36l-3.61-3.078a1.329 1.329 0 0 1-.148-1.883l.027-.031 3.313-3.735c.476-.539 1.312-.597 1.883-.12l3.668 3.316c.148.12.328.12.476-.028a.572.572 0 0 0 .09-.148 9.815 9.815 0 0 0 .508-3.078v-.121c.238-5.23-3.79-9.684-9.012-9.922h-.328c-5.52 0-9.16 4.601-9.16 9.863v.09c0 5.258 3.64 9.950 9.191 9.95a9.894 9.894 0 0 0 3.074-.598.324.324 0 0 0 .207-.418c-.03-.059-.058-.121-.09-.149m7.82 6.992a.317.317 0 0 0-.39 0c-3.25 2.032-7.011 3.137-10.86 3.106-11.253 0-19.577-8.395-19.577-18.883v-.063C72.516 16.485 81.14 7.97 91.734 8.06h.418c11.25 0 19.606 8.398 19.606 18.886v.117c0 3.649-1.074 7.204-3.106 10.25-.09.122-.09.301 0 .418l2.54 2.094c.566.477.624 1.313.148 1.883l-.031.027-3.313 3.707c-.476.54-1.312.567-1.848.09ZM298 14.453c0 7.98-6.445 14.434-14.414 14.434-7.969 0-14.414-6.453-14.414-14.434 0-7.976 6.445-14.433 14.414-14.433C291.555.02 298 6.477 298 14.453"/></svg>
+            <span class="city lp">CEQUENS.COM</span>
+          </div>
+          <div class="mid">
+            <h1 class="nm lp">MUSTAFA YİĞİT PEKTAŞ</h1>
+            <p class="tt lp">BUSINESS DEVELOPMENT MANAGER</p>
+            <span class="rule"></span>
+          </div>
+          <div class="bot lp"><span class="st"><span id="fPhone"></span><span>m.pektas@cequens.com</span></span><span class="st r"><span>THE OFFICES 4, SUITE 206</span><span>ONE CENTRAL, DWTC, DUBAI</span></span></div>
+        </div>
+      </section>
+      <section class="face back">
+        <div class="b">
+          <svg class="qr" id="qr" viewBox="0 0 10 10" aria-label="QR code that saves this contact"></svg>
+          <div class="bk">
+            <h3 class="lp">POINT A CAMERA HERE</h3>
+            <p class="lp">The code saves Mustafa's contact straight to the phone. No app needed.</p>
+            <p class="lp" style="margin-top:1.2em"><span class="dot"></span>Simple solutions, deeper connections.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <p class="hint" id="hint">Tap the card to turn it over</p>
+</main>
+
+<style>
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 max(5vw,16px) 18px;margin-top:-6px}
+.btn{min-height:46px;display:inline-flex;align-items:center;gap:10px;padding:0 20px;border-radius:999px;border:1px solid rgba(236,231,220,.18);background:rgba(255,255,255,.03);text-decoration:none;font-size:14.5px;letter-spacing:.02em;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover{background:rgba(255,255,255,.08);border-color:rgba(236,231,220,.35)}
+.btn:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.book{flex-basis:100%;max-width:420px;justify-content:center;min-height:54px;font-size:16px;font-weight:500;background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 10px 30px -10px rgba(212,36,41,.75);position:relative;overflow:hidden}
+.book:hover{background:#e0282d;border-color:#e0282d}
+.book::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 3.6s ease-in-out 1.8s infinite}
+@keyframes sheen{0%,60%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.btn.pri{background:var(--bone);color:var(--pi);border-color:var(--bone)}
+.btn.pri:hover{background:#fff}
+.btn svg{width:17px;height:17px;flex:none}
+.details{max-width:560px;margin:8px auto 0;padding:0 max(5vw,16px) 56px;display:grid;gap:2px}
+.row{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:12px 0;border-top:1px solid rgba(236,231,220,.09);font-size:15px}
+.row span:first-child{color:var(--mute);font-size:13px;padding-top:2px}
+.row a{text-decoration:none;border-bottom:1px solid rgba(240,48,52,.5);overflow-wrap:anywhere}
+.copyline{text-align:center;margin:-40px 0 40px}.mini{background:none;border:0;color:var(--mute);font-size:12.5px;letter-spacing:.04em;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:12px 10px;min-height:44px}.mini:hover{color:var(--ink)}.mini:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:4px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--bone);color:var(--pi);padding:12px 20px;border-radius:999px;font-size:14px;transition:.3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<nav class="acts" aria-label="Contact actions">
+  <a class="btn book" id="book" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a meeting</a>
+  <a class="btn" href="https://go.cequens.com/gitex?utm_source=offline_to_online&amp;utm_medium=qr_code&amp;utm_campaign=gitex_2026"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 10h4a1 1 0 0 1 1 1v10M3 21h18M8 8h3M8 12h3M8 16h3"/></svg>Company profile</a>
+  <a class="btn" id="wa" href="#" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"/></svg>WhatsApp</a>
+  <a class="btn" href="mailto:m.pektas@cequens.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+  <button class="btn" id="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>Save contact</button>
+</nav>
+<section class="details" id="det"></section>
+<p class="copyline"><button id="copy" class="mini">Copy details</button></p>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+/* ── Edit these to update the card everywhere (face, QR, saved contact) ── */
+const P = {
+  first:"Mustafa", middle:"Yiğit", last:"Pektaş", title:"Business Development Manager", org:"CEQUENS",
+  email:"m.pektas@cequens.com", web:"https://go.cequens.com/gitex?utm_source=offline_to_online&utm_medium=qr_code&utm_campaign=gitex_2026", city:"Dubai", country:"United Arab Emirates",
+  street:"One Central, The Offices 4, Suite 206", area:"Dubai World Trade Centre",
+  map:"https://www.google.com/maps/search/?api=1&query=One+Central+The+Offices+4+Dubai+World+Trade+Centre",
+  phone:"+971 58 502 3864",  // adds phone to the card, QR, contact file and WhatsApp
+  booking:"https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled",
+  linkedin:""    // e.g. "https://www.linkedin.com/in/your-handle"
+};
+
+const card=document.getElementById('card'), toast=document.getElementById('toast');
+const say=t=>{toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('on'),2200)};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const vcard=()=>["BEGIN:VCARD","VERSION:3.0",`N:${P.last};${P.first};${P.middle};;`,`FN:${P.first} ${P.middle} ${P.last}`,`ORG:${P.org}`,`TITLE:${P.title}`,
+  `EMAIL;TYPE=WORK,INTERNET:${P.email}`, P.phone?`TEL;TYPE=CELL:${P.phone.replace(/\s/g,'')}`:"",
+  `URL:${P.web}`, P.linkedin?`URL;TYPE=LinkedIn:${P.linkedin}`:"", `ADR;TYPE=WORK:;;${(P.street+', '+P.area).replace(/,/g,'\\,')};${P.city};;;${P.country}`,"END:VCARD"].filter(Boolean).join("\r\n");
+
+/* front: phone replaces email bottom-left when present */
+document.getElementById('fPhone').textContent=P.phone||'';
+if(P.phone){
+  const wa=document.getElementById('wa');wa.hidden=false;wa.href="https://wa.me/"+P.phone.replace(/\D/g,'');}
+
+/* details list */
+const rows=[["Email",`<a href="mailto:${esc(P.email)}">${esc(P.email)}</a>`]];
+if(P.phone) rows.push(["Mobile",`<a href="tel:${esc(P.phone.replace(/\s/g,''))}">${esc(P.phone)}</a>`]);
+if(P.linkedin&&P.linkedin.startsWith('https://')) rows.push(["LinkedIn",`<a href="${esc(P.linkedin)}">${esc(P.linkedin.replace(/^https:\/\/(www\.)?/,''))}</a>`]);
+rows.push(["Meet",`<a href="${esc(P.booking)}">Book a meeting with Mustafa</a>`]);
+rows.push(["Office",`<a href="${esc(P.map)}">${esc(P.street)}<br>${esc(P.area)}, ${esc(P.city)}, UAE</a>`]);
+rows.push(["Company",`<a href="${esc(P.web)}">cequens.com</a>`]);
+document.getElementById('det').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
+
+/* QR on the back encodes the full contact */
+try{const q=qrcode(0,'M');q.addData(vcard());q.make();const n=q.getModuleCount(),m=2;let d='';
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))d+=`<rect x="${c+m}" y="${r+m}" width="1.04" height="1.04"/>`;
+  const s=document.getElementById('qr');s.setAttribute('viewBox',`0 0 ${n+2*m} ${n+2*m}`);s.innerHTML=d;}catch(e){}
+
+/* light + tilt */
+const setLight=(x,y)=>{ // x,y in -1..1
+  card.style.setProperty('--ry',(x*14)+'deg');card.style.setProperty('--rx',(-y*11)+'deg');
+  card.style.setProperty('--lx',(50+x*45)+'%');card.style.setProperty('--ly',(40+y*45)+'%');
+  card.style.setProperty('--sx',(-x).toFixed(2));card.style.setProperty('--sy',(1-y*.6).toFixed(2));
+};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scene=document.querySelector('.scene');
+if(!reduce){
+  scene.addEventListener('pointermove',e=>{const b=scene.getBoundingClientRect();card.classList.add('live');
+    setLight(((e.clientX-b.left)/b.width)*2-1,((e.clientY-b.top)/b.height)*2-1)});
+  scene.addEventListener('pointerleave',()=>{card.classList.remove('live');setLight(-.25,-.2)});
+}
+setLight(-.25,-.2);
+let flipped=false,busy=false;
+/* two-stage turn: rotate to edge-on, swap faces, land from the other side, never mirrored */
+const flip=()=>{ if(busy) return; busy=true; flipped=!flipped; const dir=flipped?1:-1;
+  card.classList.remove('live','landing','snap'); card.classList.add('turning');
+  card.style.setProperty('--flip',(90*dir)+'deg');
+  setTimeout(()=>{ card.classList.toggle('showback',flipped);
+    card.classList.remove('turning'); card.classList.add('snap');
+    card.style.setProperty('--flip',(-90*dir)+'deg'); void card.offsetWidth;
+    card.classList.remove('snap'); card.classList.add('landing');
+    card.style.setProperty('--flip','0deg');
+    setTimeout(()=>{card.classList.remove('landing');busy=false},440);
+  },reduce?0:330);
+};
+card.addEventListener('click',flip);
+card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+
+/* save contact (.vcf): uses the page's download capability, falls back to the QR */
+let dl=null;
+document.getElementById('save').addEventListener('click',async()=>{
+  try{ if(!dl&&window.claude) dl=await claude.use('downloads');
+    if(dl){await dl.save({filename:'Mustafa Yigit Pektas.vcf',data:vcard()});return}
+    if(!window.claude){ /* hosted outside Claude: a normal file download */
+      const u=URL.createObjectURL(new Blob([vcard()],{type:'text/vcard'}));
+      const l=document.createElement('a');l.href=u;l.download='Mustafa Yigit Pektas.vcf';document.body.appendChild(l);l.click();l.remove();
+      setTimeout(()=>URL.revokeObjectURL(u),4000);return}
+  }catch(e){}
+  if(!flipped) flip(); say('Scan the code on the back to save the contact');
+});
+
+document.getElementById('copy').addEventListener('click',async()=>{
+  const t=[`${P.first} ${P.middle} ${P.last}`,`${P.title}, ${P.org}`,P.email,P.phone,P.linkedin,'cequens.com'].filter(Boolean).join('\n');
+  try{await navigator.clipboard.writeText(t);say('Details copied')}catch(e){say('Copy was blocked here')}
+});
+}
+</script>
+</body>
+</html>
