@@ -14,7 +14,7 @@
 <style>
 /* VOICE: quiet, exacting, expensive. A card that wins the table without raising its voice.
    IDEA: a real bone-white letterpress card lying under a single desk lamp; the light moves, the ink sits in the paper.
-   PICTURE: the card itself, large, tilting with the pointer; red CEQUENS core visible at the edge; flips to a scannable back.
+   PICTURE: the card itself, large, tilting with the pointer; red CEQUENS core visible at the edge; no back to turn to; Save contact does the saving.
    COLOUR and TYPE: boardroom charcoal ground, bone stock #F2EDE2, ink #231F20, CEQUENS red #f03034 only on the mark and the edge. Sora throughout.
    LAYOUT: one centred object, actions in a single calm row beneath, nothing else competing. */
 :root{color-scheme:dark;--bg:#121011;--bg2:#1b1819;--ink:#ece7dc;--mute:#8e8a84;--bone:#f2ede2;--bone2:#e7e0d1;--pi:#231f20;--red:#f03034;--acc:#d42429}
@@ -30,12 +30,8 @@ button,a{font:inherit;color:inherit}
 <style>
 .stage{min-height:100%;display:grid;place-items:center;padding:clamp(28px,6vh,72px) max(5vw,16px) 40px;gap:34px;align-content:center}
 .scene{perspective:1400px;width:min(560px,92vw)}
-.card{position:relative;width:100%;aspect-ratio:85/55;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.1,1);transform:rotateX(var(--rx,0deg)) rotateY(calc(var(--ry,0deg) + var(--flip,0deg)));cursor:pointer;animation:settle 1.6s cubic-bezier(.2,.7,.1,1) backwards}
+.card{position:relative;width:100%;aspect-ratio:85/55;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.1,1);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));animation:settle 1.6s cubic-bezier(.2,.7,.1,1) backwards}
 .card.live{transition:transform .12s linear}
-.card.turning{transition:transform .32s cubic-bezier(.5,0,.75,0)}
-.card.landing{transition:transform .42s cubic-bezier(.2,.8,.3,1)}
-.card.snap{transition:none}
-.card .back{display:none}.card.showback .back{display:block}.card.showback .front{display:none}
 @keyframes settle{from{transform:translateY(40px) rotateX(38deg) rotateZ(-6deg);opacity:0}to{opacity:1}}
 .face{position:absolute;inset:0;border-radius:6px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;
  background:
@@ -59,19 +55,11 @@ button,a{font:inherit;color:inherit}
 .bot{display:flex;justify-content:space-between;gap:12px;font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.12em;font-weight:400}
 .st{display:flex;flex-direction:column;gap:.35em}.st.r{text-align:right;align-items:flex-end}.bot{align-items:flex-end;font-size:clamp(7px,1.55vw,10px)}
 .rule{display:block;width:22px;height:1px;background:var(--red);margin:1.1em auto 0;opacity:.9}
-/* back */
-.b{position:absolute;inset:0;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:7%;padding:9% 9%}
-.qr{width:min(150px,30vw);aspect-ratio:1;display:block}
-.qr rect{fill:#2a2526}
-.bk h3{font-weight:400;font-size:clamp(9px,2vw,12px);letter-spacing:.24em;margin:0 0 .9em}
-.bk p{margin:0;font-weight:300;font-size:clamp(8px,1.7vw,10.5px);letter-spacing:.06em;line-height:1.75;color:#4a4446}
-.bk .dot{display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--red);margin-right:.6em;vertical-align:.05em}
 .hero{display:grid;gap:14px;justify-items:center;max-width:min(560px,92vw)}
 .ai{margin:0;text-align:center;font-size:clamp(14px,2.3vw,16px);line-height:1.5;color:#cfc9bd;text-wrap:balance}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:.1em;animation:pulse 2s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(240,48,52,.6)}100%{box-shadow:0 0 0 10px rgba(240,48,52,0)}}
 .lead{margin:0;max-width:min(560px,92vw);text-align:center;font-weight:500;font-size:clamp(21px,3.6vw,30px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance;color:var(--ink)}
-.hint{font-size:13px;color:var(--mute);letter-spacing:.04em;margin:0;text-align:center}
 </style>
 <main class="stage">
   <header class="hero">
@@ -79,7 +67,7 @@ button,a{font:inherit;color:inherit}
     <p class="ai"><span class="pulse" aria-hidden="true"></span>Now powered by next gen AI agents that answer, qualify and convert your customers 24/7.</p>
   </header>
   <div class="scene">
-    <div class="card" id="card" role="button" tabindex="0" aria-label="Business card of Mustafa Yiğit Pektaş. Press to turn over.">
+    <div class="card" id="card" role="img" aria-label="Business card of Mustafa Yiğit Pektaş, Business Development Manager, CEQUENS. +971 58 550 1448, m.pektas@cequens.com">
       <div class="shadow"></div>
       <div class="edge"></div><div class="edge e2"></div>
       <section class="face front">
@@ -96,19 +84,8 @@ button,a{font:inherit;color:inherit}
           <div class="bot lp"><span class="st"><span id="fPhone"></span><span>m.pektas@cequens.com</span></span><span class="st r"><span>THE OFFICES 4, SUITE 206</span><span>ONE CENTRAL, DWTC, DUBAI</span></span></div>
         </div>
       </section>
-      <section class="face back">
-        <div class="b">
-          <svg class="qr" id="qr" viewBox="0 0 10 10" aria-label="QR code that saves this contact"></svg>
-          <div class="bk">
-            <h3 class="lp">POINT A CAMERA HERE</h3>
-            <p class="lp">The code saves Mustafa's contact straight to the phone. No app needed.</p>
-            <p class="lp" style="margin-top:1.2em"><span class="dot"></span>Simple solutions, deeper connections.</p>
-          </div>
-        </div>
-      </section>
     </div>
   </div>
-  <p class="hint" id="hint">Tap the card to turn it over</p>
 </main>
 
 <style>
@@ -142,16 +119,15 @@ button,a{font:inherit;color:inherit}
 <p class="copyline"><button id="copy" class="mini">Copy details</button></p>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 {
-/* ── Edit these to update the card everywhere (face, QR, saved contact) ── */
+/* Edit these to update the card everywhere (face, saved contact, WhatsApp) */
 const P = {
   first:"Mustafa", middle:"Yiğit", last:"Pektaş", title:"Business Development Manager", org:"CEQUENS",
   email:"m.pektas@cequens.com", web:"https://go.cequens.com/gitex?utm_source=offline_to_online&utm_medium=qr_code&utm_campaign=gitex_2026", city:"Dubai", country:"United Arab Emirates",
   street:"One Central, The Offices 4, Suite 206", area:"Dubai World Trade Centre",
   map:"https://www.google.com/maps/search/?api=1&query=One+Central+The+Offices+4+Dubai+World+Trade+Centre",
-  phone:"+971 58 550 1448",  // adds phone to the card, QR, contact file and WhatsApp
+  phone:"+971 58 550 1448",  // adds phone to the card, contact file and WhatsApp
   booking:"https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled",
   linkedin:""    // e.g. "https://www.linkedin.com/in/your-handle"
 };
@@ -178,11 +154,6 @@ rows.push(["Office",`<a href="${esc(P.map)}">${esc(P.street)}<br>${esc(P.area)},
 rows.push(["Company",`<a href="${esc(P.web)}">cequens.com</a>`]);
 document.getElementById('det').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
 
-/* QR on the back encodes the full contact */
-try{qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];const q=qrcode(0,'M');q.addData(vcard());q.make();const n=q.getModuleCount(),m=2;let d='';
-  for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))d+=`<rect x="${c+m}" y="${r+m}" width="1.04" height="1.04"/>`;
-  const s=document.getElementById('qr');s.setAttribute('viewBox',`0 0 ${n+2*m} ${n+2*m}`);s.innerHTML=d;}catch(e){}
-
 /* light + tilt */
 const setLight=(x,y)=>{ // x,y in -1..1
   card.style.setProperty('--ry',(x*14)+'deg');card.style.setProperty('--rx',(-y*11)+'deg');
@@ -197,33 +168,18 @@ if(!reduce){
   scene.addEventListener('pointerleave',()=>{card.classList.remove('live');setLight(-.25,-.2)});
 }
 setLight(-.25,-.2);
-let flipped=false,busy=false;
-/* two-stage turn: rotate to edge-on, swap faces, land from the other side, never mirrored */
-const flip=()=>{ if(busy) return; busy=true; flipped=!flipped; const dir=flipped?1:-1;
-  card.classList.remove('live','landing','snap'); card.classList.add('turning');
-  card.style.setProperty('--flip',(90*dir)+'deg');
-  setTimeout(()=>{ card.classList.toggle('showback',flipped);
-    card.classList.remove('turning'); card.classList.add('snap');
-    card.style.setProperty('--flip',(-90*dir)+'deg'); void card.offsetWidth;
-    card.classList.remove('snap'); card.classList.add('landing');
-    card.style.setProperty('--flip','0deg');
-    setTimeout(()=>{card.classList.remove('landing');busy=false},440);
-  },reduce?0:330);
-};
-card.addEventListener('click',flip);
-card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
 
-/* save contact (.vcf): uses the page's download capability, falls back to the QR */
+/* save contact (.vcf): uses the page's download capability, or a normal download outside Claude */
 let dl=null;
 document.getElementById('save').addEventListener('click',async()=>{
   try{ if(!dl&&window.claude) dl=await claude.use('downloads');
     if(dl){await dl.save({filename:'Mustafa Yigit Pektas.vcf',data:vcard()});return}
     if(!window.claude){ /* hosted outside Claude: a normal file download */
-      const u=URL.createObjectURL(new Blob([vcard()],{type:'text/vcard'}));
+      const u=URL.createObjectURL(new Blob([vcard()],{type:'text/vcard;charset=utf-8'}));
       const l=document.createElement('a');l.href=u;l.download='Mustafa Yigit Pektas.vcf';document.body.appendChild(l);l.click();l.remove();
       setTimeout(()=>URL.revokeObjectURL(u),4000);return}
   }catch(e){}
-  if(!flipped) flip(); say('Scan the code on the back to save the contact');
+  say('Saving was blocked here. Use Copy details instead');
 });
 
 document.getElementById('copy').addEventListener('click',async()=>{
