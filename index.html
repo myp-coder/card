@@ -179,7 +179,7 @@ rows.push(["Company",`<a href="${esc(P.web)}">cequens.com</a>`]);
 document.getElementById('det').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
 
 /* QR on the back encodes the full contact */
-try{const q=qrcode(0,'M');q.addData(vcard());q.make();const n=q.getModuleCount(),m=2;let d='';
+try{qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];const q=qrcode(0,'M');q.addData(vcard());q.make();const n=q.getModuleCount(),m=2;let d='';
   for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))d+=`<rect x="${c+m}" y="${r+m}" width="1.04" height="1.04"/>`;
   const s=document.getElementById('qr');s.setAttribute('viewBox',`0 0 ${n+2*m} ${n+2*m}`);s.innerHTML=d;}catch(e){}
 
