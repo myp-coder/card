@@ -125,34 +125,36 @@ button,a{font:inherit;color:inherit}
 .ctrl button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(236,231,220,.22);background:rgba(255,255,255,.04);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s,opacity .2s}
 .ctrl button:hover{background:rgba(255,255,255,.1);border-color:rgba(236,231,220,.4)}
 .ctrl button:disabled{opacity:.35;cursor:default}
-.ctrl button:focus-visible,.track:focus-visible,.go:focus-visible,.dots button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.ctrl button:focus-visible,.track:focus-visible,.wcta a:focus-visible,.dots button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .ctrl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .count{min-width:64px;text-align:center;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
 .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--edge);padding:4px var(--edge) 20px;scrollbar-width:none;overscroll-behavior-x:contain}
 .track::-webkit-scrollbar{display:none}
-.sl{position:relative;flex:none;width:min(440px,84vw);aspect-ratio:1/1;scroll-snap-align:start;container-type:inline-size;border-radius:18px;display:flex;flex-direction:column;color:#fff;isolation:isolate;box-shadow:0 18px 40px -22px rgba(0,0,0,.8)}
+.sl{position:relative;flex:none;width:min(440px,84vw);aspect-ratio:25/22;scroll-snap-align:start;container-type:inline-size;border-radius:18px;display:flex;flex-direction:column;color:#fff;isolation:isolate;box-shadow:0 18px 40px -22px rgba(0,0,0,.8)}
 .deco{position:absolute;inset:0;border-radius:inherit;overflow:hidden;z-index:-1;background:var(--sbg)}
 .ring{position:absolute;left:61cqw;top:-24cqw;width:59cqw;height:59cqw;border-radius:50%;background:var(--sring)}
 .sl-top{display:flex;justify-content:space-between;align-items:center;padding:7cqw 7.4cqw 0}
 .sl-logo{width:22cqw;height:auto;display:block;fill:var(--slogo)}
 .sl-ic{width:10.4cqw;height:10.4cqw;min-width:40px;min-height:40px;border-radius:50%;display:grid;place-items:center;background:var(--sicbg);color:var(--sic)}
 .sl-ic svg{width:46%;height:46%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.sl-body{flex:1;padding:5cqw 7.4cqw 6cqw;display:flex;flex-direction:column;align-items:flex-start}
+.sl-body{flex:1;padding:5cqw 7.4cqw 7.4cqw;display:flex;flex-direction:column;align-items:flex-start}
 .sl-tag{display:inline-block;padding:1.2cqw 2.6cqw;border-radius:999px;font-weight:600;font-size:max(12.5px,2.4cqw);line-height:1.3;background:var(--stagbg);color:var(--stag)}
 .sl h3{margin:3.4cqw 0 0;font-weight:700;font-size:clamp(22px,6.6cqw,34px);line-height:1.06;letter-spacing:-.02em;color:var(--shead);text-wrap:balance}
 .sl p{margin:3cqw 0 0;font-weight:400;font-size:max(14px,3cqw);line-height:1.45;color:var(--sbody)}
 .chips{list-style:none;margin:3.6cqw 0 0;padding:0;display:flex;flex-wrap:wrap;gap:1.4cqw}
 .chips li{padding:1.3cqw 2.6cqw;border-radius:999px;font-weight:600;font-size:max(12.5px,2.5cqw);line-height:1.25;background:var(--schip);color:var(--schipt)}
-.go{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:max(54px,13.9cqw);padding:0 7.4cqw;border-radius:0 0 18px 18px;background:var(--sband);color:#fff;text-decoration:none;font-weight:500;font-size:max(15px,3.1cqw)}
-.go svg{width:max(20px,3.6cqw);height:auto;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.go:hover svg{transform:translateX(4px)}
-.sl.red{--sbg:#D42228;--sring:rgba(255,255,255,.1);--slogo:#fff;--sicbg:rgba(255,255,255,.16);--sic:#fff;--stagbg:#fff;--stag:#D42228;--shead:#fff;--sbody:rgba(255,255,255,.88);--schip:rgba(255,255,255,.16);--schipt:#fff;--sband:#231F20}
-.sl.dark{--sbg:#231F20;--sring:#5E1F22;--slogo:#fff;--sicbg:rgba(255,255,255,.12);--sic:#fff;--stagbg:#D42228;--stag:#fff;--shead:#fff;--sbody:rgba(255,255,255,.82);--schip:#3A3536;--schipt:#fff;--sband:#D42228}
-.sl.light{--sbg:#fff;--sring:#FCEEEE;--slogo:#EE2F35;--sicbg:#F8DFE0;--sic:#D42228;--stagbg:#FCEEEE;--stag:#B8161D;--shead:#231F20;--sbody:#4A4446;--schip:#F3F2F2;--schipt:#231F20;--sband:#D42228}
+.sl.red{--sbg:#D42228;--sring:rgba(255,255,255,.1);--slogo:#fff;--sicbg:rgba(255,255,255,.16);--sic:#fff;--stagbg:#fff;--stag:#D42228;--shead:#fff;--sbody:rgba(255,255,255,.88);--schip:rgba(255,255,255,.16);--schipt:#fff}
+.sl.dark{--sbg:#231F20;--sring:#5E1F22;--slogo:#fff;--sicbg:rgba(255,255,255,.12);--sic:#fff;--stagbg:#D42228;--stag:#fff;--shead:#fff;--sbody:rgba(255,255,255,.82);--schip:#3A3536;--schipt:#fff}
+.sl.light{--sbg:#fff;--sring:#FCEEEE;--slogo:#EE2F35;--sicbg:#F8DFE0;--sic:#D42228;--stagbg:#FCEEEE;--stag:#B8161D;--shead:#231F20;--sbody:#4A4446;--schip:#F3F2F2;--schipt:#231F20}
 .dots{display:flex;justify-content:center;gap:6px;padding:4px 16px 0}
 .dots button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
 .dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(236,231,220,.25);transition:background .2s,width .2s}
 .dots button[aria-current="true"]::before{width:22px;border-radius:999px;background:var(--red)}
+.wcta{display:flex;justify-content:center;padding:22px max(5vw,16px) 0}
+.wcta a{min-height:52px;display:inline-flex;align-items:center;gap:10px;padding:0 26px;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:500;font-size:15.5px;box-shadow:0 10px 30px -12px rgba(212,36,41,.75);transition:background .2s}
+.wcta a:hover{background:#e0282d}
+.wcta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.wcta a:hover svg{transform:translateX(3px)}
 </style>
 <section class="what" id="what" aria-labelledby="wh2">
   <div class="whead">
@@ -172,7 +174,6 @@ button,a{font:inherit;color:inherit}
         <p>Show us how you reach customers today, by SMS, WhatsApp, calls or chat. We&#x27;ll show you what to fix first and how we&#x27;d do it.</p>
         <ul class="chips"><li>OTP and alerts</li><li>Campaigns</li><li>Customer service</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl red" aria-roledescription="slide" aria-label="2 of 9: Relay · For online stores">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -183,7 +184,6 @@ button,a{font:inherit;color:inherit}
         <p>WhatsApp and SMS journeys that run on your orders, carts and customer history. Connects to Salla, Zid, Shopify and WooCommerce.</p>
         <ul class="chips"><li>Abandoned carts</li><li>COD confirmation</li><li>Repeat orders</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl dark" aria-roledescription="slide" aria-label="3 of 9: Octwin · AI agents">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -194,7 +194,6 @@ button,a{font:inherit;color:inherit}
         <p>They book appointments, take orders, send payment links and open support cases on WhatsApp and the web, in Arabic and English. Your team steps in only for the exceptions.</p>
         <ul class="chips"><li>Bookings</li><li>Orders</li><li>Payment links</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="4 of 9: Engage · Customer service">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -205,7 +204,6 @@ button,a{font:inherit;color:inherit}
         <p>WhatsApp, Instagram, Messenger and web chat, shared by your whole team. A bot can take the first reply and hand over to a person with the full history.</p>
         <ul class="chips"><li>Shared inbox</li><li>Chat history</li><li>Bot and human</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="5 of 9: WhatsApp Business API">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -216,7 +214,6 @@ button,a{font:inherit;color:inherit}
         <p>Official Meta Business Solution Provider, with template approvals and audit logs built in, and SMS as a backup when a message can&#x27;t get through.</p>
         <ul class="chips"><li>OTP and alerts</li><li>Approval flows</li><li>SMS fallback</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="6 of 9: SMS API">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -227,7 +224,6 @@ button,a{font:inherit;color:inherit}
         <p>One-time passwords, alerts and campaigns under your own sender name, with a delivery report for every message you send.</p>
         <ul class="chips"><li>OTP</li><li>Alerts</li><li>Campaigns</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="7 of 9: Verification Hub">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -238,7 +234,6 @@ button,a{font:inherit;color:inherit}
         <p>One-time passwords on WhatsApp, SMS and voice. If the first channel doesn&#x27;t deliver, the code goes out on the next one automatically.</p>
         <ul class="chips"><li>WhatsApp OTP</li><li>SMS fallback</li><li>Voice OTP</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="8 of 9: Voice API &amp; IVR">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -249,7 +244,6 @@ button,a{font:inherit;color:inherit}
         <p>Automated reminders, voice OTP and cloud IVR menus, so callers reach the right team without anyone picking up first.</p>
         <ul class="chips"><li>IVR menus</li><li>Voice OTP</li><li>Reminders</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
     <article class="sl light" aria-roledescription="slide" aria-label="9 of 9: Number Lookup">
       <div class="deco" aria-hidden="true"><span class="ring"></span></div>
@@ -260,10 +254,10 @@ button,a{font:inherit;color:inherit}
         <p>Clean your contact lists before a campaign and catch bad numbers at sign-up, so you stop paying for messages that never arrive.</p>
         <ul class="chips"><li>Clean lists</li><li>Sign-up checks</li><li>Lower waste</li></ul>
       </div>
-      <a class="go" href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </article>
   </div>
   <div class="dots" id="dots" role="group" aria-label="Choose a slide"></div>
+  <div class="wcta"><a href="https://bookings.cloud.microsoft/book/CEQUENSIntroCall@cequens.com/?ismsaljsauthenabled">Book a 20-minute call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
 </section>
 <section class="details" id="det"></section>
 <p class="copyline"><button id="copy" class="mini">Copy details</button></p>
